@@ -39,16 +39,22 @@ The default configuration that has flags for all relays.
 The default configuration for the Discord to Terraria relay. For more information on how to get a BOT token, visit the [Discord Relay Setup](Discord-Relay-Setup) page.
 ```json
 {
-  "Comment": "Get a BOT_TOKEN from https://discordapp.com/developers/applications/",
+  "CommentGuide": "Setup Guide: https://tinyurl.com/TCR-Setup",
   "EnableDiscord": true,
-  "CommandPrefix": "!",
-  "FirstTimeMessageShown": false,
-  "AlwaysShowFirstTimeMessage": false,
+  "CommandPrefix": "t!",
+  "ShowPoweredByMessageOnStartup": true,
+  "OwnerUserId": 0,
+  "ManagerUserIds": [
+    0
+  ],
+  "AdminUserIds": [
+    0
+  ],
   "EndPoints": [
     {
       "BotToken": "BOT_TOKEN",
       "Channel_IDs": [
-        0
+        00000000000
       ]
     }
   ],
@@ -57,6 +63,8 @@ The default configuration for the Discord to Terraria relay. For more informatio
   "FormatHelp3": "%worldname% = World Name",
   "FormatHelp4": "%message% = Initial message content",
   "FormatHelp5": "%bossname% = Name of boss being summoned (only for VanillaBossSpawned)",
+  "FormatHelp6": "%groupprefix% = Group prefix",
+  "FormatHelp7": "%groupsuffix% = Group suffix",
   "PlayerChatFormat": ":speech_left: **%playername%:** %message%",
   "PlayerLoggedInFormat": ":small_blue_diamond: **%playername%** joined the server.",
   "PlayerLoggedOutFormat": ":small_orange_diamond: **%playername%** left the server.",
