@@ -78,9 +78,9 @@ The default configuration for the Discord to Terraria relay. For more informatio
 If you want to setup multiple channels, your channel ID's would look like this
 ```json
       "Channel_IDs": [
-        00000000000,
         11111111111,
-        22222222222
+        22222222222,
+        33333333333
       ]
 ```
 
