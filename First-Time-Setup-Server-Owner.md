@@ -12,7 +12,7 @@ Both TShock and tModLoader are not required together. Please choose only one of 
 * Alternatively, place the mod in **../My Games/Terraria/ModLoader/Mods**
 
 ### TShock
-* Download [TerrariaChatRelay-TShock Plugin](https://github.com/xPanini/TCR-TerrariaChatRelay-TShock/releases)
+* Download [TerrariaChatRelay-TShock Plugin](https://github.com/xPanini/TCR-TerrariaChatRelay/releases)
 * Unzip the .ZIP file 
 * Place the contents in **TShock Folder/ServerPlugins**
 
