@@ -75,4 +75,13 @@ The default configuration for the Discord to Terraria relay. For more informatio
 }
 ```
 
+If you want to setup multiple channels, your channel ID's would look like this
+```json
+      "Channel_IDs": [
+        00000000000,
+        11111111111,
+        22222222222
+      ]
+```
+
 You will be required to make changes to the config in order to begin using the TerrariaChatRelay. Configure the flags appropriately, then restart your server. Your changes will take effect upon reloading then you're done!
