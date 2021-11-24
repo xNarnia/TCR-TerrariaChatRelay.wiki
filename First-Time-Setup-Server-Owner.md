@@ -1,0 +1,70 @@
+## Getting Started
+Installing TerrariaChatRelay (or TCR for short) is very simple as installing the required mods and starting up your server. Only the server is required to download and install this mod. If you try to run the mod on tModLoader from in-game using Terraria.exe, it will automatically be disabled.
+
+**This mod will only run from a server console. 
+<br />tModLoader users must use tModLoaderServer.exe. This should be located in your Terraria folder.**
+
+Both TShock and tModLoader are not required together. Please choose only one of the two below.
+
+### tModLoader
+* Download [TerrariaChatRelay Mod](https://github.com/xPanini/TCR-TerrariaChatRelay/releases)
+* Install the mod by double-clicking it
+* Alternatively, place the mod in **../My Games/Terraria/ModLoader/Mods**
+
+### TShock
+* Download [TerrariaChatRelay-TShock Plugin](https://github.com/xPanini/TCR-TerrariaChatRelay-TShock/releases)
+* Unzip the .ZIP file 
+* Place the contents in **TShock Folder/ServerPlugins**
+
+## Mod Config
+When you initialize your server, a new folder with new configuration files called **TCR.json** and **TerrariaChatRelay-Discord.json** will be generated. In here, you will find useful flags for enabling and disabling different features, as well as entire relays. 
+
+The TerrariaChatRelay.json file is located in your **Mod Configs folder**, usually found in your Documents/My Games/Terraria/TModLoader folder.
+
+Below is a sample of the default configuration.
+
+### TCR.json
+The default configuration that has flags for all relays.
+```json
+{
+  "ShowChatMessages": true,
+  "ShowGameEvents": true,
+  "ShowServerStartMessage": true,
+  "ShowServerStopMessage": true,
+  "CheckForLatestVersion": true
+}
+```
+
+### TerrariaChatRelay-Discord.json
+The default configuration for the Discord to Terraria relay. For more information on how to get a BOT token, visit the [Discord Relay Setup](Discord-Relay-Setup) page.
+```json
+{
+  "Comment": "Get a BOT_TOKEN from https://discordapp.com/developers/applications/",
+  "EnableDiscord": true,
+  "CommandPrefix": "!",
+  "FirstTimeMessageShown": false,
+  "AlwaysShowFirstTimeMessage": false,
+  "EndPoints": [
+    {
+      "BotToken": "BOT_TOKEN",
+      "Channel_IDs": [
+        0
+      ]
+    }
+  ],
+  "FormatHelp1": "You can insert any of these formatters to change how your message looks! (CASE SENSITIVE)",
+  "FormatHelp2": "%playername% = Player Name",
+  "FormatHelp3": "%worldname% = World Name",
+  "FormatHelp4": "%message% = Initial message content",
+  "FormatHelp5": "%bossname% = Name of boss being summoned (only for VanillaBossSpawned)",
+  "PlayerChatFormat": ":speech_left: **%playername%:** %message%",
+  "PlayerLoggedInFormat": ":small_blue_diamond: **%playername%** joined the server.",
+  "PlayerLoggedOutFormat": ":small_orange_diamond: **%playername%** left the server.",
+  "WorldEventFormat": "**%message%**",
+  "ServerStartingFormat": ":small_blue_diamond: **%message%**",
+  "ServerStoppingFormat": ":small_orange_diamond: **%message%**",
+  "VanillaBossSpawned": ":anger: **%bossname% has awoken!**"
+}
+```
+
+You will be required to make changes to the config in order to begin using the TerrariaChatRelay. Configure the flags appropriately, then restart your server. Your changes will take effect upon reloading then you're done!
