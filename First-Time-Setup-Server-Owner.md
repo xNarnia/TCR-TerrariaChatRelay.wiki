@@ -36,7 +36,8 @@ The default configuration that has flags for all relays.
 ```
 
 ### TerrariaChatRelay-Discord.json
-The default configuration for the Discord to Terraria relay. For more information on how to get a BOT token, visit the [Discord Relay Setup](Discord-Relay-Setup) page.
+The default configuration for the Discord to Terraria relay.
+<br />For more information on how to get a BOT token, visit the [Discord Relay Setup](Discord-Relay-Setup) page.
 ```json
 {
   "CommentGuide": "Setup Guide: https://tinyurl.com/TCR-Setup",
