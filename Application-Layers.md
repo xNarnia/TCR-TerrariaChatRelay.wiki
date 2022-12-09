@@ -16,7 +16,9 @@ Let's go over the layers individually to understand more!
 
 # Layers
 ## Layer - TerrariaChatRelay Core
-Let's start from the middle with TerrariaChatRelay's core. This is the meat 🥩 of the plugin, containing the foundational logic to process chat, commands, routing, configurations, and more. It receives incoming chat from above (ChatClients) and below (Terraria through the Adapters). It is not concerned with anything else other than taking chat, processing it appropriately, and sending it to the other end. It's also the parent connection manager, handling it's own connection to the adapter and it's own connection to the ChatClient (not the Chat Provider, a key difference).
+Let's start from the middle with TerrariaChatRelay's core. This is the meat 🥩 of the plugin, containing the foundational logic to process chat, commands, routing, configurations, and more. It receives incoming chat from above (ChatClients) and below (Terraria through the Adapters). It is not concerned with anything else other than taking chat, processing it appropriately, and sending it to the other end. 
+
+It's also the parent connection manager, handling it's own internal connection to the adapter and it's own internal connection to the ChatClient (not the Chat Provider, a key difference).
 
 ## Layer - Adapter
 Adapters are one of the buns 🍞 of the plugin. They help TCR figure out where to get chat from on TShock/TML. Where do I get boss events? How do I see when a player logs on? Can you connect me to Terraria? Without an adapter, TCR has no way of knowing how to communicate with TShock/TML to communicate with Terraria. 
