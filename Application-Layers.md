@@ -3,7 +3,7 @@ A hamburger 🍔 has three layers (2 buns and a patty). You can swap the bread, 
 
 Just like a cheeseburger has layers, 6 layers all come together to make TCR work. TCR itself consists of 3 layers that all use abstraction.
 
-TCR having 3 layers allows us to have the same freedom as a hamburger. Pieces are replaceable, easily changeable, distinctive, and just as delicious.
+TCR having 3 layers allows us to have the same freedom as a hamburger. Pieces are replaceable, easier to cross-platform, distinctive, and just as delicious.
 
 # Quick Breakdown
 The layers are as follows: (To be replaced with a diagram in the future)
