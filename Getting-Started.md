@@ -36,3 +36,8 @@ The key differences in the csproj files are their dependencies. Some specific de
 While it isn't important to know the application layers, it could help you understand how to develop easier and faster!
 
 [Understanding the Application Layers](Application-Layers)
+
+# Guided Examples
+## Creating a Command
+## Adding a ChatClient
+## Working with Adapters
