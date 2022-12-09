@@ -21,7 +21,7 @@ Please visit the sections below for more information. They are divided by resour
 
 ### Developer Resources
 These resources are aimed to help you design your own chat relay mod using TCR as a core framework.
-* [Getting Started](Initial-Setup)
+* [Getting Started](Getting-Started)
 * Interfaces
 * Utilities
 * Chat Hooks
