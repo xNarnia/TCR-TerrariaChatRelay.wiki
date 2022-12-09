@@ -26,7 +26,7 @@ Adapters are one of the buns 🍞 of the plugin. They help TCR figure out where 
 TCR could "hardcode" the ways for each framework and remove the need for an adapter. BUT then it would require different files for each framework inside of TCR's Core. This makes it harder to maintain, having to change code in two places. That would couple the code to each framework separately. It's just easier to have someone else do the job and translate it for us, and that someone is Adapters.
 
 ## Layer - ChatClients
-The other bun 🍞 of the plugin, ChatClients. These help TCR figure out where to chat from for any service we program. For this, we'll use Discord as an example. 
+The other bun 🍞 of the plugin, ChatClients. These help TCR figure out where to get chat from for any service we program. For this, we'll use Discord as an example. 
 
 TCR has no idea how to reach out to Discord. It could learn how to do that, but then it couples TCR to chat providers and gets messy to maintain. Plus, it's lazy. 🦥 It's only interested in receiving chat, not where and how to get it. 
 
