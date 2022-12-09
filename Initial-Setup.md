@@ -3,7 +3,7 @@ TerrariaChatRelay is a cross-platform plugin with the ability to route text from
 Currently, TShock and TModLoader are both supported with .NET 6 as the base framework.
 
 # Requirements
-* Visual Studio 2022 (Community is fine)
-* TerrariaChatRelay GitHub repo
-* [Install .NET6](https://dotnet.microsoft.com/download/dotnet/6.0)
+* [Visual Studio 2022](https://visualstudio.microsoft.com/vs/community/) (Community is fine)
+* TerrariaChatRelay Source Code
+* [Install .NET 6 SDK](https://dotnet.microsoft.com/download/dotnet/6.0)
 * TShock and/or TModLoader for debugging
