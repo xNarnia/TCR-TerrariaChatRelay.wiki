@@ -30,7 +30,7 @@ The other bun 🍞 of the plugin, ChatClients. These help TCR figure out where t
 
 TCR has no idea how to reach out to Discord. It could learn how to do that, but then it couples TCR to chat providers and gets messy to maintain. Plus, it's lazy. 🦥 It's only interested in receiving chat, not where and how to get it. 
 
-ChatClients are programmed to figure out how to connect to a chat provider. Once they connect, they know how to send and receive chat to that provider. They also know the strict rules and regulations a chat provider might have so the connection can be maintained. They can also take the chat and dress it up however they like before sending it to the chat provider. For example, Discord has the ability to bold text or put text into boxes. Discord can do it's own fancy formatting on the chat it receives from TCR before sending it off.
+ChatClients are programmed to figure out how to connect to a chat provider. Once they connect, ChatClients know how to send and receive chat to that provider. They also know the strict rules and regulations a chat provider might have so the connection can be maintained. They can also take the chat and dress it up however they like before sending it to the chat provider. For example, Discord has the ability to bold text or put text into boxes. Discord can do it's own fancy formatting on the chat it receives from TCR before sending it off.
 
 ChatClients do all of this for TCR and it's none the wiser. 
 
