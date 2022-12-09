@@ -5,5 +5,7 @@ Currently, TShock and TModLoader are both supported with .NET 6 as the base fram
 # Requirements
 * [Visual Studio 2022](https://visualstudio.microsoft.com/vs/community/) (Community is fine)
 * [Install .NET 6 SDK](https://dotnet.microsoft.com/download/dotnet/6.0)
-* [TModLoader](https://store.steampowered.com/app/1281930/tModLoader/) installed for TML development
-* TerrariaChatRelay Source Code
+* [Git to pull source code](https://desktop.github.com/)
+* [TModLoader](https://store.steampowered.com/app/1281930/tModLoader/) for TML development
+
+# 
