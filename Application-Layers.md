@@ -6,13 +6,15 @@ Just like a cheeseburger has layers, 6 layers all come together to make TCR work
 TCR having 3 layers allows us to have the same freedom as a hamburger. Pieces are replaceable, easier to cross-platform, distinctive, and just as delicious.
 
 # Quick Breakdown
-The layers are as follows: (To be replaced with a diagram in the future)
-* Chat Service
+The layers are as follows:
+* Chat Provider
 * ChatClient
 * TerrariaChatRelay Core
 * Adapter
 * Game framework (TShock or TML)
 * Terraria
+
+![image](https://user-images.githubusercontent.com/7970069/206730830-c3aaf911-fe8d-471b-8a66-601d2e9c295b.png)
 
 Let's go over the layers individually to understand more!
 
