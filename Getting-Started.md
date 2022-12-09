@@ -34,4 +34,5 @@ These two solutions each have their own .csproj files separated by TShock and TM
 The key differences in the csproj files are their dependencies. Some specific dependencies are required to allow them to compile for their specific framework.
 
 While it isn't important to know the application layers, it could help you understand how to develop easier and faster!
+
 [Understanding the Application Layers](Application-Layers)
