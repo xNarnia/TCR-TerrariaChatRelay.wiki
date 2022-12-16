@@ -1,6 +1,6 @@
 Hey! So you want to develop TerrariaChatRelay things? Wowzers! We can do help you do that!!!! Let's begin. 😎
 
-TerrariaChatRelay (TCR) is a double cheeseburger, 10 piece chicken nugget- Wait. That's my McDonald's order. 
+TerrariaChatRelay (TCR) is a double cheeseburger, 10 piece chicken nugget- Omg. That's my McDonald's order. 
 
 TerrariaChatRelay (TCR) is a cross-platform plugin with the ability to route text from any chat platform (you can program) to Terraria.
 
@@ -38,6 +38,7 @@ While it isn't important to know the application layers, it could help you under
 [Understanding the Application Layers](Application-Layers)
 
 # Guided Examples
-## Creating a Command
+## [Creating a Command](https://github.com/xNarnia/TCR-TerrariaChatRelay/tree/master/Examples)
+A simple TCRPlugin skeleton to get you started on adding commands to your TCR! 
 ## Adding a ChatClient
 ## Working with Adapters
