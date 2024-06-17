@@ -2,7 +2,7 @@
 Installing TerrariaChatRelay (or TCR for short) starts with installing the required mods and starting up your server. Only the server is required to download and install this mod. If you try to run the mod on tModLoader from in-game using Terraria.exe, it will automatically be disabled.
 
 **This mod will only run from a server console. 
-<br />tModLoader users must use tModLoaderServer.exe. This should be located in your Terraria folder.**
+<br />tModLoader users must use start-tModLoaderServer.bat. This should be located in your Terraria folder.**
 
 Both TShock and tModLoader are not required together. Please choose only one of the two below.
 
