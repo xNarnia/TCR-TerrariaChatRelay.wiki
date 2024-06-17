@@ -16,8 +16,8 @@ Both TShock and tModLoader are not required together. Please choose only one of 
 * Unzip the .ZIP file 
 * Place the contents in **TShock Folder/ServerPlugins**
 
-## Mod Config
-When you initialize your server, a new folder with new configuration files called **TCR.json** and **TerrariaChatRelay-Discord.json** will be generated. In here, you will find useful flags for enabling and disabling different features, as well as entire relays. 
+## Configuration File
+TerrariaChatRelay does not currently use ModConfig for TModLoader. When you initialize your server, a new folder with new configuration files called **TCR.json** and **TerrariaChatRelay-Discord.json** will be generated. In here, you will find useful flags for enabling and disabling different features, as well as entire relays. 
 
 The TerrariaChatRelay.json file is located in your **Mod Configs folder**, usually found in your Documents/My Games/Terraria/TModLoader folder.
 
