@@ -31,7 +31,7 @@ The first step to creating a new BOT is having an account to create the BOT unde
 <br />This will prevent strangers from randomly adding your BOT to their Discord server.
 <br /><img src="https://i.imgur.com/jSqgvHI.png" width="500px" />
 10. Toggle the **Message Content Intent** feature.
-<br /><img src="https://cdn.discordapp.com/attachments/698369130155212880/1024019761115439164/NewTCRToggle.gif" />
+<br /><img src="https://github.com/user-attachments/assets/0831a7bb-dffa-4035-95fc-ee85d5cdcc14" />
 11. Go to the **OAuth2** page.
 <br />Set up the BOT permissions accordingly, then press the **Copy** button.
 <br /><img src="https://i.imgur.com/63qvWnk.png" width="500px" />
