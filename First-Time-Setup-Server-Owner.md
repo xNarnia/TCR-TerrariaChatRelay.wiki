@@ -108,3 +108,10 @@ If you want to setup multiple channels, your channel ID's would look like this
 ```
 
 You will be required to make changes to the config in order to begin using the TerrariaChatRelay. Configure the flags appropriately, then restart your server. Your changes will take effect upon reloading then you're done!
+
+# FAQ
+### Websocket connection was closed!
+You might have `Message Content Intent` disabled in your Developer Portal. You need to enable it for the bot to see your Discord messages.
+
+### Problems persist? Join the Discord!
+You can [join our Discord](https://discord.com/invite/xAQGT4VetN) for more help.
